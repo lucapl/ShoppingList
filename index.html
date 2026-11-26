@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting to Shopping List</title>
+
+  <meta http-equiv="refresh" content="0;url=shoppinglist:auth-callback">
+</head>
+<body>
+  <p>Redirecting to Shopping List...</p>
+
+  <a href="shoppinglist://auth-callback">
+    Open Shopping List
+  </a>
+
+  <script>
+    window.location.replace("shoppinglist://auth-callback");
+  </script>
+</body>
+</html>
