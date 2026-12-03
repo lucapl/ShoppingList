@@ -1,0 +1,20 @@
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="108"
+  height="108"
+  viewBox="0 0 108 108"
+>
+  <!-- Background -->
+  <rect
+    width="108"
+    height="108"
+    fill="#0F766E"
+  />
+
+  <!-- White shapes -->
+  <path
+    fill="#FFFFFF"
+    d="M28 34h52v8H28z M34 50h40v28H34z"
+  />
+</svg>

@@ -6,15 +6,84 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Redirecting to Shopping List</title>
 
-  <meta http-equiv="refresh" content="0;url=shoppinglist:auth-callback">
-  <link rel="redirect_uri" href="shoppinglist://auth-callback">
-</head>
-<body>
-  <p>Redirecting to Shopping List...</p>
+  <meta http-equiv="refresh" content="0;url=shoppinglist://auth-callback">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <style>
+    :root {
+      --primary-color: #0F766E;
+      --text-color: #FFFFFF;
+    }
 
-  <a href="shoppinglist://auth-callback">
-    Open Shopping List
-  </a>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      background: var(--primary-color);
+      color: var(--text-color);
+      font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .page {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .logo {
+      width: 108px;
+      height: 108px;
+      display: block;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    .message {
+      margin-top: 24px;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      line-height: 1.5;
+      color: var(--text-color);
+    }
+  </style>
+
+</head>
+
+<body>
+  <div id="page" class="page">
+
+    <img
+      src="img/logo.svg"
+      alt="Shopping List"
+      class="logo"
+    />
+
+    <p class="message">
+      Redirecting to Shopping List...
+    </p>
+
+  </div>
 
   <script>
     window.location.replace("shoppinglist://auth-callback");
