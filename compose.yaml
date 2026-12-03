@@ -1,5 +1,7 @@
+name: shopping-list 
+
 services:
-  shopping_list:
+  auth-api:
     build: .
-    posrts:
+    ports:
       - "8080:80"
