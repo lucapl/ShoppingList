@@ -1,0 +1,5 @@
+services:
+  shopping_list:
+    build: .
+    posrts:
+      - "8080:80"
